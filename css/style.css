@@ -1,0 +1,11 @@
+.card{
+    height: 350px;
+    padding: 10px 15px;
+}
+.card img{
+    width: 100px;
+}
+.card .price  .old_price{
+    text-decoration: line-through;
+    color: rgb(241, 14, 33);
+}
